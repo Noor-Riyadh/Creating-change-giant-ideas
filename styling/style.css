@@ -1,0 +1,384 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* https://nicepage.com/website-templates/preview/creating-change-giant-ideas-4968845?device=desktop */
+
+/* Notes */
+/* How to make the underline under Freeki word ? done  */
+/* Make the nav icons using svg and images */
+/* Drop back filter  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+
+:root {
+    --primary-color: rgb(52, 54, 90);
+    --text-light: #ffffff;
+    --text-dark: rgb(17, 17, 17);
+    --font-body: 'Open Sans', sans-serif;
+}
+
+
+header {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* padding: 1rem 10%; */
+    padding: 1rem clamp(1rem, 5vw, 10%);
+
+    .burger-icon,
+    .menu-checkbox {
+        display: none;
+    }
+
+    img {
+        height: clamp (30px, 5vh, 60px);
+        width: auto;
+    }
+
+    nav {
+        display: flex;
+        /* gap: 1rem; */
+        gap: clamp(0.5rem, 2vw, 1rem);
+
+        a {
+            text-decoration: none;
+            color: black;
+            font-weight: 600;
+            font-size: clamp(14px, 1.5vw, 16px);
+
+        }
+    }
+}
+
+.hero-section {
+    width: 100%;
+    background-color: #f1bb13;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--text-dark);
+
+    .container {
+        width: 70%;
+        display: flex;
+
+        img {
+            height: 500px;
+            object-fit: cover;
+
+
+        }
+
+        .right {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 1rem;
+
+            h5 {
+                font-weight: 400;
+                text-transform: uppercase;
+                font-size: 18px;
+            }
+
+            h2 {
+                font-weight: 700;
+                font-size: 48px;
+            }
+
+            p {
+                font-size: 16px;
+                font-style: italic;
+
+                a {
+                    /* text-decoration: none;
+                    color: var(--text-dark); */
+                    /* How to make the underline under Freeki word ? */
+                    /* border-bottom: 2px solid var(--text-dark); */
+                    /* padding-bottom: 2px; */
+
+                    /* Or we can use this way  */
+                    text-decoration: underline;
+                    text-decoration-thickness: 2px;
+                    text-underline-offset: 4px;
+                    /* Moves the line down */
+                    color: var(--text-dark);
+
+
+
+                }
+            }
+
+            button {
+                background-color: var(--primary-color);
+                border: none;
+                border-radius: 30px;
+                cursor: pointer;
+                padding: 15px 40px;
+                transition: background-color 0.3s ease;
+
+                a {
+                    text-decoration: none;
+                    text-transform: uppercase;
+                    color: var(--text-light);
+                    font-weight: 600;
+                    line-height: 1.4;
+
+                }
+            }
+        }
+
+    }
+
+}
+
+
+.help-section {
+    width: 100%;
+    /* background-color: aqua; */
+    color: var(--text-dark);
+    padding: 30px;
+
+    .container {
+        width: 100%;
+        height: 100%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .upper-section {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+
+        img {
+            height: 300px;
+            object-fit: cover;
+        }
+
+
+    }
+
+    .lower-section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 1rem;
+
+        h2 {
+            font-weight: 700;
+            font-size: 42px;
+        }
+
+        p {
+            max-width: 55%;
+        }
+
+        .Link_pargraph {
+            font-size: 16px;
+            font-style: italic;
+
+            a {
+                text-decoration: none;
+
+                text-decoration: none;
+                color: var(--text-dark);
+                border-bottom: 2px solid var(--text-dark);
+                padding-bottom: 2px;
+
+            }
+
+
+
+        }
+
+        /* Changes I have made to apply the animatation on the button  */
+        button {
+            background-color: var(--primary-color);
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            /* CHANGE 1: Remove padding from the button itself */
+            padding: 0px;
+            /* CHANGE 2: Add this to prevent the link corners from sticking out */
+            overflow: hidden;
+            /* transition: background-color 0.3s ease; */
+
+            a {
+                /* CHANGE 3: VERY IMPORTANT. 
+                By default, <a> is "inline" (small). 
+               "block" makes it fill the whole button width. */
+                display: block;
+
+                /* CHANGE 4: Put the padding HERE. 
+               This makes the clickable area 15px top/bottom and 40px left/right. */
+                padding: 15px 40px;
+
+                /* CHANGE 5: Keeps the link "on top" of any animation layers */
+                position: relative;
+                z-index: 10;
+                text-decoration: none;
+                text-transform: uppercase;
+                color: var(--text-light);
+                font-weight: 600;
+                line-height: 1.4;
+                transition: background-color 0.3s ease;
+
+
+            }
+
+            &:hover {
+                opacity: 0.9;
+            }
+        }
+    }
+
+}
+
+.About-section {
+    width: 100%;
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+
+    .container {
+        width: 100%;
+        display: flex;
+        /* align-items: center; */
+        justify-content: center;
+        padding: 30px;
+        color: var(--text-light);
+        gap: 2rem;
+
+        .left-section {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+
+            h2 {
+                font-size: 36px;
+                font-weight: 700;
+
+            }
+
+            h4 {
+                font-size: 18px;
+                font-weight: 700;
+                text-transform: uppercase;
+                max-width: 280px;
+                letter-spacing: 1.5px;
+                line-height: 1.4;
+
+            }
+
+            p {
+                max-width: 320px;
+            }
+
+            .nav-links {
+                display: flex;
+                flex-direction: row;
+                gap: 10px;
+
+                a {
+                    margin-top: 10px;
+                    color: var(--text-dark);
+                    border-radius: 50%;
+                    background-color: var(--text-light);
+                    width: 30px;
+                    height: 30px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    text-decoration: none;
+                }
+            }
+
+        }
+
+        .middle-section {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+
+            h4 {
+                font-size: 16px;
+                font-weight: 700;
+                letter-spacing: 1.5px;
+                line-height: 1.4;
+                text-transform: uppercase;
+            }
+
+            ul {
+                li {
+                    font-size: 16px;
+                    list-style: none;
+                }
+            }
+
+            p {
+                max-width: 220px;
+            }
+        }
+
+        .right-section {
+            /* background-color: black; */
+            display: flex;
+
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+
+                input,
+                textarea {
+                    width: 100%;
+                    padding: 15px;
+                    border: none;
+                    outline: none;
+                    color: #333;
+
+                }
+
+                button {
+                    background-color: rgb(241, 187, 19);
+                    color: var(--text-dark);
+                    padding: 10px;
+                    font-weight: 700;
+                    text-transform: uppercase;
+                    border-radius: 50px;
+                    cursor: pointer;
+                    width: 100%;
+                }
+
+            }
+
+
+        }
+    }
+}
+
+footer {
+    background-color: rgb(51, 51, 51);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    padding: 30px;
+    color: var(--text-light);
+
+}

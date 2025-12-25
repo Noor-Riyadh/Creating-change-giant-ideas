@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+:root {
+    --primary-color: rgb(52, 54, 90);
+    --text-light: #ffffff;
+    --text-dark: rgb(17, 17, 17);
+    --font-body: 'Open Sans', sans-serif;
+}
+
+.About-section {
+    width: 100%;
+    background-color: var(--primary-color);
+    display: flex;
+    align-items: center;
+
+    .container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        padding: 30px;
+        color: var(--text-light);
+        gap: 2rem;
+
+        .left-section {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+
+            h2 {
+                font-size: 36px;
+                font-weight: 700;
+
+            }
+
+            h4 {
+                font-size: 18px;
+                font-weight: 700;
+                text-transform: uppercase;
+                max-width: 280px;
+                letter-spacing: 1.5px;
+                line-height: 1.4;
+
+            }
+
+            p {
+                max-width: 320px;
+            }
+
+            .nav-links {
+                display: flex;
+                flex-direction: row;
+                gap: 10px;
+
+                a {
+                    margin-top: 10px;
+                    color: var(--text-dark);
+                    border-radius: 50%;
+                    background-color: var(--text-light);
+                    width: 30px;
+                    height: 30px;
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    text-decoration: none;
+
+                    img {
+                        width: 20px;
+                        height: 20px;
+                    }
+                }
+            }
+
+        }
+
+        .middle-section {
+            display: flex;
+            flex-direction: column;
+            gap: 0.5rem;
+
+            h4 {
+                font-size: 16px;
+                font-weight: 700;
+                letter-spacing: 1.5px;
+                line-height: 1.4;
+                text-transform: uppercase;
+            }
+
+            ul {
+                li {
+                    font-size: 16px;
+                    list-style: none;
+                }
+            }
+
+            p {
+                max-width: 220px;
+            }
+        }
+
+        .right-section {
+            /* background-color: black; */
+            display: flex;
+
+            form {
+                display: flex;
+                flex-direction: column;
+                gap: 1.5rem;
+
+                input,
+                textarea {
+                    width: 100%;
+                    padding: 15px;
+                    border: none;
+                    outline: none;
+                    color: #333;
+
+                }
+
+                button {
+                    background-color: rgb(241, 187, 19);
+                    color: var(--text-dark);
+                    padding: 10px;
+                    font-weight: 700;
+                    text-transform: uppercase;
+                    border-radius: 50px;
+                    cursor: pointer;
+                    width: 100%;
+                }
+
+            }
+
+
+        }
+    }
+}
